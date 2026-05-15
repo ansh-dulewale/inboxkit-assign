@@ -1,0 +1,15 @@
+com\gridgame\controller\GridRestController.class
+com\gridgame\GridGameApplication.class
+com\gridgame\model\User.class
+com\gridgame\repository\UserRepository.class
+com\gridgame\config\WebSocketConfig.class
+com\gridgame\model\dto\UserJoinRequest.class
+com\gridgame\model\dto\ClaimResponse.class
+com\gridgame\model\dto\OnlineUserDto.class
+com\gridgame\service\GridService.class
+com\gridgame\service\UserService.class
+com\gridgame\config\CorsConfig.class
+com\gridgame\model\Block.class
+com\gridgame\repository\BlockRepository.class
+com\gridgame\model\dto\ClaimRequest.class
+com\gridgame\controller\GridWebSocketController.class

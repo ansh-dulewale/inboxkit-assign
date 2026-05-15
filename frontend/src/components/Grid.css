@@ -1,0 +1,48 @@
+.grid-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.grid {
+  display: grid;
+  gap: 3px;
+  padding: 1.5rem;
+  background: #0d0d1a;
+  border: 1px solid #1e1e35;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.1), inset 0 0 60px rgba(0, 0, 0, 0.4);
+}
+
+.tile.placeholder {
+  background: #1a1a2e;
+  border-radius: 4px;
+  opacity: 0.3;
+}
+
+.cooldown-bar-container {
+  width: 100%;
+  max-width: 860px;
+  height: 4px;
+  background: #1e1e35;
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.cooldown-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #7c3aed, #f43f5e);
+  border-radius: 2px;
+  transition: width 0.1s linear;
+}
+
+.cooldown-label {
+  position: absolute;
+  right: 0;
+  top: 6px;
+  font-size: 0.7rem;
+  color: #64748b;
+}

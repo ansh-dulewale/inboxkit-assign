@@ -1,0 +1,65 @@
+.tile {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease, box-shadow 0.12s ease;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.tile.unclaimed {
+  background: #1a1a2e;
+  border: 1px solid #252540;
+}
+
+.tile.unclaimed:hover {
+  background: #252545;
+  border-color: #7c3aed;
+  box-shadow: 0 0 8px rgba(124, 58, 237, 0.4);
+  transform: scale(1.08);
+  z-index: 1;
+}
+
+.tile.owned {
+  border: 1px solid transparent;
+  opacity: 0.88;
+}
+
+.tile.owned:hover {
+  opacity: 1;
+  transform: scale(1.08);
+  z-index: 1;
+  filter: brightness(1.2);
+  box-shadow: 0 0 10px currentColor;
+}
+
+.tile.mine {
+  opacity: 1;
+  border: 1.5px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+.mine-indicator {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.tile.flash {
+  animation: tileFlash 0.5s ease forwards;
+}
+
+.tile.cooldown {
+  cursor: not-allowed;
+}
+
+@keyframes tileFlash {
+  0%   { filter: brightness(2) saturate(2); transform: scale(1.2); }
+  50%  { filter: brightness(1.5) saturate(1.5); }
+  100% { filter: brightness(1) saturate(1); transform: scale(1); }
+}
