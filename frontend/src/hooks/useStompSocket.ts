@@ -1,5 +1,6 @@
 import { useEffect, useRef, useCallback } from 'react';
-import { Client, IMessage, StompSubscription } from '@stomp/stompjs';
+import { Client } from '@stomp/stompjs';
+import type { IMessage, StompSubscription } from '@stomp/stompjs';
 import SockJS from 'sockjs-client';
 import type { CurrentUser } from '../types';
 

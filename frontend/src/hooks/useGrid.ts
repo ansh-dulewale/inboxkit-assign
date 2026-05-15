@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import type { Block, User, OnlineUser, ClaimResponse, CurrentUser } from '../types';
-import { IMessage } from '@stomp/stompjs';
+import type { IMessage } from '@stomp/stompjs';
 import axios from 'axios';
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:8080/api';
