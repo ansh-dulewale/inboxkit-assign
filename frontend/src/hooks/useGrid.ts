@@ -3,7 +3,7 @@ import type { Block, User, OnlineUser, ClaimResponse, CurrentUser } from '../typ
 import { IMessage } from '@stomp/stompjs';
 import axios from 'axios';
 
-const API = 'http://localhost:8080/api';
+const API = import.meta.env.VITE_API_URL || 'http://localhost:8080/api';
 
 export function useGrid(currentUser: CurrentUser | null) {
   const [blocks, setBlocks] = useState<Block[]>([]);
